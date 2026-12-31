@@ -1,0 +1,81 @@
+ci_id,region,environment,service
+CI-0001,APAC,Production,Payments
+CI-0002,Americas,Staging,ERP
+CI-0003,EMEA,Production,Payments
+CI-0004,EMEA,Production,Web
+CI-0005,EMEA,Staging,Web
+CI-0006,Americas,Staging,Payments
+CI-0007,APAC,Production,Web
+CI-0008,Americas,Production,ERP
+CI-0009,APAC,Production,Web
+CI-0010,APAC,Production,Payments
+CI-0011,EMEA,Production,Payments
+CI-0012,Americas,Production,ERP
+CI-0013,Americas,Production,Payments
+CI-0014,Americas,Production,Identity
+CI-0015,Americas,Production,Web
+CI-0016,Americas,Production,Payments
+CI-0017,EMEA,Production,Web
+CI-0018,APAC,Production,Payments
+CI-0019,Americas,Production,Payments
+CI-0020,EMEA,Production,ERP
+CI-0021,EMEA,Production,Web
+CI-0022,EMEA,Production,Payments
+CI-0023,APAC,Production,Identity
+CI-0024,Americas,Production,Data Platform
+CI-0025,Americas,Production,Data Platform
+CI-0026,EMEA,Production,ERP
+CI-0027,EMEA,Production,ERP
+CI-0028,Americas,Production,Identity
+CI-0029,EMEA,Production,Web
+CI-0030,EMEA,Production,ERP
+CI-0031,EMEA,Production,Identity
+CI-0032,APAC,Production,Payments
+CI-0033,APAC,Staging,Payments
+CI-0034,EMEA,Production,Data Platform
+CI-0035,Americas,Production,ERP
+CI-0036,APAC,Production,ERP
+CI-0037,Americas,Production,ERP
+CI-0038,Americas,Production,Web
+CI-0039,APAC,Production,Payments
+CI-0040,EMEA,Production,Payments
+CI-0041,APAC,Production,Identity
+CI-0042,Americas,Production,ERP
+CI-0043,Americas,Staging,Web
+CI-0044,EMEA,Production,ERP
+CI-0045,APAC,Production,ERP
+CI-0046,Americas,Production,Data Platform
+CI-0047,EMEA,Production,Payments
+CI-0048,Americas,Production,ERP
+CI-0049,Americas,Production,ERP
+CI-0050,Americas,Production,ERP
+CI-0051,Americas,Production,Data Platform
+CI-0052,APAC,Production,Identity
+CI-0053,EMEA,Production,Data Platform
+CI-0054,EMEA,Production,Identity
+CI-0055,EMEA,Production,ERP
+CI-0056,APAC,Production,ERP
+CI-0057,EMEA,Production,Data Platform
+CI-0058,APAC,Production,ERP
+CI-0059,Americas,Production,Identity
+CI-0060,Americas,Staging,Payments
+CI-0061,Americas,Staging,Identity
+CI-0062,Americas,Production,Data Platform
+CI-0063,EMEA,Production,Payments
+CI-0064,Americas,Staging,Data Platform
+CI-0065,EMEA,Production,ERP
+CI-0066,APAC,Production,Payments
+CI-0067,Americas,Production,Identity
+CI-0068,EMEA,Production,ERP
+CI-0069,APAC,Production,Identity
+CI-0070,EMEA,Staging,Payments
+CI-0071,Americas,Production,Web
+CI-0072,APAC,Production,Web
+CI-0073,EMEA,Production,Payments
+CI-0074,APAC,Production,Identity
+CI-0075,Americas,Production,Identity
+CI-0076,EMEA,Staging,Web
+CI-0077,APAC,Production,Web
+CI-0078,APAC,Production,Web
+CI-0079,EMEA,Production,Data Platform
+CI-0080,Americas,Production,Web
