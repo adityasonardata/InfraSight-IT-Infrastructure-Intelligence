@@ -21,8 +21,6 @@ Output: `data/processed/incident_mart.csv`.
 ## Data provenance
 All rows in `data/sample` are **synthetically generated** for this portfolio demonstration. Do not describe them as real incidents, confidential company data, or public API records. SLA thresholds (P1 4h, P2 8h, P3 24h, P4 72h) are illustrative, not an organization's policy.
 
-## Dashboard
-See [Power BI build instructions](docs/POWER_BI_BUILD.md). The included [dashboard mockup](dashboard/mockups/command_center.png) is an illustrative preview generated outside Power BI, **not an authentic Power BI screenshot**.
 
 ## Project structure
 - `data/sample`: synthetic incidents, CMDB, changes
